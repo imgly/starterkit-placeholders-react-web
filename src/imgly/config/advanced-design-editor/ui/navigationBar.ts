@@ -54,6 +54,7 @@ export function setupNavigationBar(cesdk: CreativeEditorSDK): void {
     // ============================
     // Left Section
     // ============================
+    'ly.img.documentSettings.navigationBar',
     'ly.img.undoRedo.navigationBar',
     'ly.img.pageResize.navigationBar',
 
